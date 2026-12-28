@@ -1,0 +1,39 @@
+5: ## 📌 What is a Database?
+59: ## 1️⃣ Relational Database (RDBMS)
+104: ## 2️⃣ NoSQL Databases (Not Only SQL- Non-Relational)
+244: ## 3️⃣ Hierarchical Database
+270: ## 4️⃣ Network Database
+298: ## 5️⃣ Object-Oriented Database (OODBMS)
+337: ## 6️⃣ NewSQL Databases
+358: ## 7️⃣ Time-Series Database (TSDB)
+379: ## 8️⃣ Vector Database
+401: ## 9️⃣ In-Memory Database
+422: ## 🔟 Multimodel Database
+447: ## 1️⃣1️⃣ Search Engine Database
+472: ## 1️⃣2️⃣ Ledger / Blockchain Database
+500: ## 1️⃣4️⃣ Spatial Database
+761: ## 1️⃣5️⃣ Object-Relational Database
+793: ## 1️⃣6️⃣ Columnar OLAP-Native Database
+820: ## 1️⃣7️⃣ Streaming / Event Store Database
+852: ## 1️⃣8️⃣ RDF Triplestore
+886: ## 1️⃣9️⃣ Probabilistic / ML-Native Database
+915: ## 2️⃣0️⃣ Tensor / Array Database
+946: ## 2️⃣1️⃣ Deductive / Datalog Database
+996: ## 🅰 Centralized Database
+1016: ## 🅱 Distributed Database
+1046: ## 🅲 Cloud Database (DBaaS)
+1092: ## 🅳 Embedded Database
+1117: ## 🔶 OLTP (Online Transaction Processing)
+1135: ## 🔶 Data Warehouse (OLAP — Online Analytical Processing)
+1146: ## 🧩 OLAP Architecture (Simplified)
+1162: ## 📦 OLAP Data Model: Star Schema (Most Common)
+1187: ## 🚀 Popular OLAP Systems & Tools
+1199: ## 📈 Real-World Use Cases
+1208: ## ✅ Why Use OLAP?
+1243: ## 🆚 OLAP vs OLTP (Key Difference)
+1279: ## 🔷 Data Lakehouse
+1343: ## 🔷 GROUP 1 — RDBMS vs NoSQL (4 Sub-Types)
+1574: ## 🔷 GROUP 2 — MODERN / SPECIALIZED DATABASES
+1755: ## 🔷 GROUP 3 — NICHE / LEGACY / SPECIAL-PURPOSE DATABASES
+1904: ## 🔷 GROUP 4 — MULTIMODEL & DATA WAREHOUSE
+2036: ## 🔷 MASTER QUICK-REFERENCE (All Types in One View)
